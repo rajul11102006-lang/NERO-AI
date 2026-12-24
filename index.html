@@ -117,8 +117,9 @@ btn.onclick=async()=>{
  status.textContent="Menghubungkan ke AI...";
 
  try{
-    const client=await Client.connect(
-  "https://hugging-apps-wan2-2-animate-2-14b.hf.space"
+   const client=await Client.connect(
+   "https://nero-ai-proxy.rajul11102006.workers.dev"
+);
   status.textContent="AI sedang membuat video...";
 
   const result=await client.predict("/animate",{
